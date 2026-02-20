@@ -1,0 +1,23 @@
+TASK 16 – Time Series Forecasting
+
+Dataset Used:
+Store Item Demand Forecasting (Kaggle)
+
+Steps Performed:
+1. Loaded dataset and converted date column to datetime.
+2. Aggregated daily sales into monthly sales.
+3. Visualized sales trend over time.
+4. Checked seasonality using rolling mean.
+5. Split data into train (80%) and test (20%) chronologically.
+6. Applied Exponential Smoothing model.
+7. Forecasted sales for test period.
+8. Evaluated performance using MAE and MAPE.
+
+Results:
+MAE: 228722.97
+MAPE: 23.36%
+
+Conclusion:
+The model captured the upward trend in sales. 
+MAPE of 23% indicates acceptable forecasting accuracy.
+Further improvements can include adding seasonality and tuning parameters.
